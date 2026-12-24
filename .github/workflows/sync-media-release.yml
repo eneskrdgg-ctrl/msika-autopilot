@@ -1,0 +1,59 @@
+name: Sync Media to Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Hedef GitHub Release etiketi'
+        type: string
+        required: true
+        default: 'season-1-media'
+      source_branch:
+        description: 'MP4 dosyalarinin bulundugu gecici branch'
+        type: string
+        required: true
+        default: 'media-staging'
+      delete_branch:
+        description: 'Yukleme tamamlandiktan sonra gecici branch silinsin mi?'
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gecici medya branch indir
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_branch }}
+
+      - name: Release hazirla ve MP4 dosyalarini yukle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "$TAG" --notes "Msika Autopilot video assets ($TAG)"
+          fi
+          shopt -s nullglob
+          files=(*.mp4)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "Hic .mp4 dosyasi bulunamadi!"
+            exit 1
+          fi
+          echo "Yuklenen dosyalar: ${files[*]}"
+          gh release upload "$TAG" "${files[@]}" --clobber
+          gh release view "$TAG" --json assets --jq '.assets[] | "\(.name) (\(.size) bytes) -> \(.url)"'
+
+      - name: Gecici branch temizle
+        if: inputs.delete_branch == true
+        env:
+          SOURCE_BRANCH: ${{ inputs.source_branch }}
+        run: |
+          git config user.name "msika-autopilot-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git push origin --delete "$SOURCE_BRANCH" || true
