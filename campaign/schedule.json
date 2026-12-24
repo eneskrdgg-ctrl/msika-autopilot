@@ -1,0 +1,83 @@
+{
+  "series": "Found on Msika",
+  "season": 1,
+  "brand": {
+    "name": "Msika",
+    "website": "https://getmsika.com",
+    "instagram": "@getmsika",
+    "facebookPageId": "1462920000241341",
+    "timezone": "Africa/Lusaka"
+  },
+  "episodes": [
+    {
+      "id": "s1e1",
+      "episodeNumber": 1,
+      "season": 1,
+      "title": "Ep 1: The K 500 Box",
+      "location": "Kabwata → Kabulonga → EastPark Mall",
+      "publishAt": "2026-12-26T16:30:00Z",
+      "platforms": ["instagram", "facebook", "tiktok"],
+      "assetName": "episode-1-found-on-msika-v2-animated.mp4",
+      "videoUrl": "https://github.com/eneskrdgg-ctrl/msika-autopilot/releases/download/season-1-media/episode-1-found-on-msika-v2-animated.mp4",
+      "caption": "Every market in Lusaka closes at 6… except one. 🇿🇲\nChanda needed a laptop. She found a K 500 locked copper box on Msika.\nWatch till the very end… what do YOU think is inside? 👇\n\nDrop your theory in the comments! Episode 2 drops next!\nBuy & sell locally across Zambia in Kwacha: getmsika.com\n\n#Msika #GetMsika #FoundOnMsika #Lusaka #Zambia #BuyAndSellZambia #KwachaDeals #EastParkMall #ZambianTikTok",
+      "firstComment": "Best guess wins a shoutout in Episode 2! 👇 Laptop? Cash? Something older?",
+      "enabled": true
+    },
+    {
+      "id": "s1e2",
+      "episodeNumber": 2,
+      "season": 1,
+      "title": "Ep 2: The Secret Inside",
+      "location": "EastPark Mall → Kamwala → Woodlands",
+      "publishAt": "2026-12-28T16:30:00Z",
+      "platforms": ["instagram", "facebook", "tiktok"],
+      "assetName": "episode-2-found-on-msika.mp4",
+      "videoUrl": "https://github.com/eneskrdgg-ctrl/msika-autopilot/releases/download/season-1-media/episode-2-found-on-msika.mp4",
+      "caption": "She finally opened the K 500 copper box… and got a message from Kamwala. 🔓🇿🇲\nIn Episode 2 of Found on Msika, Chanda discovers the green Shop ✓ filter to spot verified local shops in seconds.\nThen comes the twist: \"Come with K 2,000 by Friday…\" 😳\n\nWould you go to Kitwe for that? Comment below! 👇\nFind trusted local shops & neighbours across Zambia: getmsika.com\n\n#Msika #GetMsika #FoundOnMsika #Kamwala #Woodlands #Lusaka #Zambia #VerifiedShops #KwachaDeals #ZambianTikTok",
+      "firstComment": "K 2,000 by Friday… trust the message or walk away? Drop your answer! 👇",
+      "enabled": true
+    },
+    {
+      "id": "s1e3",
+      "episodeNumber": 3,
+      "season": 1,
+      "title": "Ep 3: Turn Your Drawer Into Kwacha",
+      "location": "Kabwata → Chilenje",
+      "publishAt": "2026-12-30T16:30:00Z",
+      "platforms": ["instagram", "facebook", "tiktok"],
+      "assetName": "episode-3-found-on-msika.mp4",
+      "videoUrl": "https://github.com/eneskrdgg-ctrl/msika-autopilot/releases/download/season-1-media/episode-3-found-on-msika.mp4",
+      "caption": "Chanda needed K 2,000 by Friday — so she opened her own drawer. 💡🇿🇲\nThree photos. Sixty seconds. ZERO listing fees. That is how fast you turn unused items into Kwacha on Msika.\nJust as she hits her goal… a warning ping lights up her screen: \"Don't come alone.\" 👀\n\nWhat is sitting in YOUR drawer right now that could turn into Kwacha?\nPost free in 60 seconds: getmsika.com\n\n#Msika #GetMsika #FoundOnMsika #Chilenje #Kabwata #Lusaka #Zambia #SideHustleZambia #SellFree #KwachaDeals",
+      "firstComment": "Name ONE item in your house you could list on Msika in 60 seconds! 👇",
+      "enabled": true
+    },
+    {
+      "id": "s1e4",
+      "episodeNumber": 4,
+      "season": 1,
+      "title": "Ep 4: The Copperbelt Connection",
+      "location": "Lusaka → Ndola → Kitwe",
+      "publishAt": "2027-01-01T16:30:00Z",
+      "platforms": ["instagram", "facebook", "tiktok"],
+      "assetName": "episode-4-found-on-msika.mp4",
+      "videoUrl": "https://github.com/eneskrdgg-ctrl/msika-autopilot/releases/download/season-1-media/episode-4-found-on-msika.mp4",
+      "caption": "From Lusaka to Ndola to Kitwe — the signal led straight to the Copperbelt. 🇿🇲\nOn Msika, one tap switches across 20+ Zambian towns and Saved Alerts notify you the moment what you need appears.\nThen Seller #01 says Chanda's MIDDLE NAME… 😱\n\nWho do YOU think Seller #01 really is? Season 1 Finale drops next!\nExplore 20+ Zambian towns on getmsika.com\n\n#Msika #GetMsika #FoundOnMsika #Kitwe #Ndola #Copperbelt #Lusaka #Zambia #BuyAndSellZambia #ZambianTikTok",
+      "firstComment": "Theory check: HOW did Seller #01 know Chanda's middle name?! 👇",
+      "enabled": true
+    },
+    {
+      "id": "s1e5",
+      "episodeNumber": 5,
+      "season": 1,
+      "title": "Ep 5: Zambia's Pocket Market (Finale)",
+      "location": "Kitwe → Lusaka → Livingstone",
+      "publishAt": "2027-01-03T16:30:00Z",
+      "platforms": ["instagram", "facebook", "tiktok"],
+      "assetName": "episode-5-found-on-msika.mp4",
+      "videoUrl": "https://github.com/eneskrdgg-ctrl/msika-autopilot/releases/download/season-1-media/episode-5-found-on-msika.mp4",
+      "caption": "The truth behind the K 500 copper box is finally out… and it changes everything. 🇿🇲✨\nIn the Season 1 Finale of Found on Msika, Chanda sees what happens when neighbours trade with trust and zero middleman.\nStay till the final 5 seconds — Livingstone just dropped a new clue: \"Vintage 1974 Camera · K 200 · One photo left inside.\" 📸\n\nShould we bring Season 2 in Livingstone?! Type \"SEASON 2\" in the comments! 👇\nJoin Zambia's pocket marketplace today: getmsika.com\n\n#Msika #GetMsika #FoundOnMsika #Livingstone #Lusaka #Kitwe #Zambia #SeasonFinale #PayItForward #ZambianTikTok",
+      "firstComment": "Want Season 2 in Livingstone?! Comment \"SEASON 2\" right now! 🇿🇲📸",
+      "enabled": true
+    }
+  ]
+}

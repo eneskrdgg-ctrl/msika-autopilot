@@ -1,0 +1,19 @@
+{
+  "name": "msika-autopilot",
+  "version": "1.0.0",
+  "description": "Msika (getmsika.com) $0/ay otonom sosyal medya yayinlayici ve haftalik raporlama sistemi (GitHub Actions + ucretsiz resmi Meta & TikTok API)",
+  "type": "commonjs",
+  "author": "Msika (getmsika.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "publish": "node src/autopublish.js",
+    "publish:dry": "node src/autopublish.js --dry-run",
+    "report": "node src/weeklyReport.js",
+    "health": "node src/healthCheck.js",
+    "token:meta": "node scripts/exchange-meta-token.js",
+    "test": "node tests/run_tests.js"
+  }
+}

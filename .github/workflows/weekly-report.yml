@@ -1,0 +1,59 @@
+name: Weekly Report (Sunday)
+
+on:
+  schedule:
+    # Her Pazar 17:00 UTC = 20:00 TRT (Turkiye) / 19:00 CAT (Zambiya)
+    - cron: '0 17 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo indir
+        uses: actions/checkout@v4
+
+      - name: Node.js 22 hazirla
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Haftalik Turkce performans raporu uret
+        id: gen_report
+        env:
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_POST_MODE: ${{ secrets.TIKTOK_POST_MODE || 'inbox' }}
+        run: node src/weeklyReport.js
+
+      - name: Raporu arsive kaydet
+        run: |
+          git config user.name "msika-autopilot-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ state/published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(report): haftalik rapor ${{ steps.gen_report.outputs.week_label }} [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Haftalik Rapor Issue ac (e-posta bildirimi tetikler)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT_TITLE: ${{ steps.gen_report.outputs.report_title }}
+          REPORT_PATH: ${{ steps.gen_report.outputs.report_path }}
+        run: |
+          gh label create "weekly-report" --color "0D6B3F" --description "Haftalik Msika performans raporu" --force || true
+          gh issue create \
+            --title "$REPORT_TITLE" \
+            --body-file "$REPORT_PATH" \
+            --label "weekly-report"

@@ -1,0 +1,83 @@
+name: Autopublish (Daily)
+
+on:
+  schedule:
+    # Her gun 16:30 UTC = 18:30 CAT (Zambiya) / 19:30 TRT (Turkiye)
+    - cron: '30 16 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Gercek paylasim yapmadan test et (Dry-Run)'
+        type: boolean
+        required: false
+        default: false
+      force_id:
+        description: 'Belirli bir bolumu hemen paylas (orn: s1e1)'
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo indir
+        uses: actions/checkout@v4
+
+      - name: Node.js 22 hazirla
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Zamanlanmis bolumleri yayinla
+        id: run_pub
+        continue-on-error: true
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          FORCE_ID: ${{ inputs.force_id || '' }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_POST_MODE: ${{ secrets.TIKTOK_POST_MODE || 'inbox' }}
+        run: node src/autopublish.js
+
+      - name: Yayin durumunu (state/published.json) kaydet
+        if: inputs.dry_run != true
+        run: |
+          git config user.name "msika-autopilot-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet state/published.json; then
+            git add state/published.json
+            git commit -m "chore(state): guncel yayin durumu [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Hata varsa GitHub Issue uyarisi ac (e-posta bildirimi)
+        if: steps.run_pub.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUMMARY_MD: ${{ steps.run_pub.outputs.summary_md }}
+        run: |
+          gh label create "publish-error" --color "C8262F" --description "Otomatik paylasim hatasi" --force || true
+          cat <<'EOF' > /tmp/alert.md
+          ## Msika Autopilot — Yayın Hatası Uyarısı
+
+          Otomatik yayın sırasında bir veya daha fazla platformda hata oluştu:
+
+          EOF
+          printf '%s\n' "$SUMMARY_MD" >> /tmp/alert.md
+          printf '\nDetaylar için Actions kaydını kontrol edin: https://github.com/%s/actions/runs/%s\n' "${{ github.repository }}" "${{ github.run_id }}" >> /tmp/alert.md
+          gh issue create \
+            --title "⚠️ Msika Autopilot Yayın Hatası ($(date -u +%Y-%m-%d))" \
+            --body-file /tmp/alert.md \
+            --label "publish-error"
+          exit 1
