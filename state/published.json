@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-25T17:01:57.392Z",
+  "lastRunAt": "2026-12-26T16:57:26.318Z",
   "lastReportAt": "2026-12-24T14:06:42.845Z",
-  "episodes": {},
+  "episodes": {
+    "mn1": {
+      "title": "Ep 1: Zero to K 18,500",
+      "platforms": {
+        "instagram": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-26T16:57:26.318Z"
+        },
+        "facebook": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-26T16:57:26.318Z"
+        },
+        "tiktok": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-26T16:57:26.318Z"
+        }
+      }
+    }
+  },
   "history": []
 }
