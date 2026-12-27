@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-26T16:57:26.318Z",
+  "lastRunAt": "2026-12-27T16:57:32.686Z",
   "lastReportAt": "2026-12-24T14:06:42.845Z",
   "episodes": {
     "mn1": {
@@ -9,17 +9,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-26T16:57:26.318Z"
+          "checkedAt": "2026-12-27T16:57:32.686Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-26T16:57:26.318Z"
+          "checkedAt": "2026-12-27T16:57:32.686Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-26T16:57:26.318Z"
+          "checkedAt": "2026-12-27T16:57:32.686Z"
         }
       }
     }
