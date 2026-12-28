@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-27T16:57:32.686Z",
+  "lastRunAt": "2026-12-28T17:14:30.846Z",
   "lastReportAt": "2026-12-27T17:27:58.596Z",
   "episodes": {
     "mn1": {
@@ -9,17 +9,37 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-27T16:57:32.686Z"
+          "checkedAt": "2026-12-28T17:14:30.846Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-27T16:57:32.686Z"
+          "checkedAt": "2026-12-28T17:14:30.846Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-27T16:57:32.686Z"
+          "checkedAt": "2026-12-28T17:14:30.846Z"
+        }
+      }
+    },
+    "mn2": {
+      "title": "Ep 2: EastPark, 9 PM",
+      "platforms": {
+        "instagram": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-28T17:14:30.846Z"
+        },
+        "facebook": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-28T17:14:30.846Z"
+        },
+        "tiktok": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-28T17:14:30.846Z"
         }
       }
     }
