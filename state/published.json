@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-29T17:11:05.397Z",
+  "lastRunAt": "2026-12-30T21:45:21.009Z",
   "lastReportAt": "2026-12-27T17:27:58.596Z",
   "episodes": {
     "mn1": {
@@ -9,17 +9,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-29T17:11:05.397Z"
+          "checkedAt": "2026-12-30T21:45:21.009Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-29T17:11:05.397Z"
+          "checkedAt": "2026-12-30T21:45:21.009Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-29T17:11:05.397Z"
+          "checkedAt": "2026-12-30T21:45:21.009Z"
         }
       }
     },
@@ -29,17 +29,37 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-29T17:11:05.397Z"
+          "checkedAt": "2026-12-30T21:45:21.009Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-29T17:11:05.397Z"
+          "checkedAt": "2026-12-30T21:45:21.009Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-29T17:11:05.397Z"
+          "checkedAt": "2026-12-30T21:45:21.009Z"
+        }
+      }
+    },
+    "mn3": {
+      "title": "Ep 3: The Drawer Secret",
+      "platforms": {
+        "instagram": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-30T21:45:21.009Z"
+        },
+        "facebook": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-30T21:45:21.009Z"
+        },
+        "tiktok": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2026-12-30T21:45:21.009Z"
         }
       }
     }
