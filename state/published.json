@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-30T21:45:21.009Z",
+  "lastRunAt": "2026-12-31T17:10:48.787Z",
   "lastReportAt": "2026-12-27T17:27:58.596Z",
   "episodes": {
     "mn1": {
@@ -9,17 +9,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         }
       }
     },
@@ -29,17 +29,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         }
       }
     },
@@ -49,17 +49,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-30T21:45:21.009Z"
+          "checkedAt": "2026-12-31T17:10:48.787Z"
         }
       }
     }
