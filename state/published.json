@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-31T17:10:48.787Z",
+  "lastRunAt": "2027-01-01T22:22:07.506Z",
   "lastReportAt": "2026-12-27T17:27:58.596Z",
   "episodes": {
     "mn1": {
@@ -9,17 +9,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         }
       }
     },
@@ -29,17 +29,17 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         }
       }
     },
@@ -49,17 +49,37 @@
         "instagram": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         },
         "facebook": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         },
         "tiktok": {
           "status": "skipped_unconfigured",
           "note": "API sirri henuz eklenmedi (GitHub Secrets).",
-          "checkedAt": "2026-12-31T17:10:48.787Z"
+          "checkedAt": "2027-01-01T22:22:07.506Z"
+        }
+      }
+    },
+    "mn4": {
+      "title": "Ep 4: Signal From Kitwe",
+      "platforms": {
+        "instagram": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2027-01-01T22:22:07.506Z"
+        },
+        "facebook": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2027-01-01T22:22:07.506Z"
+        },
+        "tiktok": {
+          "status": "skipped_unconfigured",
+          "note": "API sirri henuz eklenmedi (GitHub Secrets).",
+          "checkedAt": "2027-01-01T22:22:07.506Z"
         }
       }
     }
